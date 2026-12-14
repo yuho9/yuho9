@@ -1,10 +1,11 @@
+
 <div align="center">
 
 <img src="./assets/banner.svg" width="100%" alt="From idea to experience" />
 
 # 안녕하세요, 유호연입니다.
 
-**아이디어를 서비스로 구현하는 개발자**
+Web Developer
 
 Statistics & Computer Science · UMC 11th WEB
 
@@ -12,48 +13,60 @@ Statistics & Computer Science · UMC 11th WEB
 
 </div>
 
-## About me
+## About Me
 
-무엇을 만들 것인지, 왜 필요한지, 어떻게 효율적으로 구현할 수 있을지 고민합니다.
-서비스 기획과 사용자 경험을 이해하며, 팀원들과 함께 아이디어를 실제로 작동하는 결과물로 만들어 가는 개발자를 지향합니다.
+동덕여자대학교에서 정보통계학과 컴퓨터학을 공부하고 있습니다.
 
-- 동덕여자대학교 정보통계학과 · 컴퓨터학 복수전공
-- UMC 11기 WEB 파트
-- NPC 게임개발 동아리 프로젝트 경험
+웹 개발뿐만 아니라 서비스 기획과 사용자 경험에도 관심이 있습니다. 팀 프로젝트를 통해 데이터베이스 설계, 웹 개발, 기획 및 협업을 경험했으며 현재 React와 Spring Boot를 공부하고 있습니다.
 
-## Selected projects
+- 동덕여자대학교 정보통계학과 / 컴퓨터학 복수전공
+- UMC 11기 WEB
+- NPC 9기 게임 개발팀
 
-| Project | Overview | Stack |
-| :-- | :-- | :-- |
-| [CampusMatching](https://github.com/yuho9/0103DBP) | 대학생 팀 프로젝트 매칭 및 협업 플랫폼 · 팀장 | Java, Servlet, JSP, Oracle, MyBatis |
-| [LINER NOTES](https://github.com/yuho9/liner-notes) | 음악과 이야기를 발견하는 에디토리얼 웹서비스 · 교과 과제 기반 AI 보조 리뉴얼 | React, TypeScript, Redux Toolkit |
-| [DAYVIEW](https://github.com/yuho9/dayview) | 일상을 별점과 감정으로 기록하는 개인 웹서비스 · 개발 중 | React, TypeScript / Spring Boot, MySQL 학습 및 개발 |
-| [Rocket Rider](https://app.notion.com/p/435299e587b9812e8269dd8df06690c4) | 우주 배달 시뮬레이션 게임 · Unity 개발팀 | Unity, C# |
+## Projects
 
-## Tech stack
+| Project | Description | Tech Stack |
+| --- | --- | --- |
+| [CampusMatching](https://github.com/yuho9/0103DBP/tree/yuhoyeon) | 대학생 팀 프로젝트 매칭 및 협업 플랫폼 | Java, JSP, Servlet, Oracle, MyBatis |
+| [LINER NOTES](https://github.com/yuho9/liner-notes) | 음악과 이야기를 발견하는 온라인 음악 편집숍 | React, TypeScript, Redux Toolkit |
+| [DAYVIEW](https://github.com/yuho9/dayview) | 별점과 감정으로 일상을 기록하는 개인 리뷰 서비스 | React, Spring Boot, MySQL |
+| [Rocket Rider](https://app.notion.com/p/435299e587b9812e8269dd8df06690c4) | 2D 우주 배달 시뮬레이션 게임 | Unity, C# |
 
-**Web development**
+## Tech Stack
 
-![HTML](https://img.shields.io/badge/HTML-F7F5ED?style=flat-square&logo=html5&logoColor=E34F26) ![CSS](https://img.shields.io/badge/CSS-F7F5ED?style=flat-square&logo=css&logoColor=1572B6) ![JavaScript](https://img.shields.io/badge/JavaScript-E8EDE3?style=flat-square&logo=javascript&logoColor=354C39) ![TypeScript](https://img.shields.io/badge/TypeScript-E8EDE3?style=flat-square&logo=typescript&logoColor=3178C6) ![React](https://img.shields.io/badge/React-E8EDE3?style=flat-square&logo=react&logoColor=354C39) ![Java](https://img.shields.io/badge/Java-F7F5ED?style=flat-square&logo=openjdk&logoColor=354C39) ![Oracle](https://img.shields.io/badge/Oracle-F7F5ED?style=flat-square&logo=oracle&logoColor=F80000)
+### Frontend
 
-**Learning**
+![HTML](https://img.shields.io/badge/HTML-F7F5ED?style=flat-square&logo=html5&logoColor=E34F26)
+![CSS](https://img.shields.io/badge/CSS-F7F5ED?style=flat-square&logo=css&logoColor=1572B6)
+![JavaScript](https://img.shields.io/badge/JavaScript-E8EDE3?style=flat-square&logo=javascript&logoColor=354C39)
+![TypeScript](https://img.shields.io/badge/TypeScript-E8EDE3?style=flat-square&logo=typescript&logoColor=3178C6)
+![React](https://img.shields.io/badge/React-E8EDE3?style=flat-square&logo=react&logoColor=354C39)
 
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-E8EDE3?style=flat-square&logo=springboot&logoColor=6B856C) ![MySQL](https://img.shields.io/badge/MySQL-E8EDE3?style=flat-square&logo=mysql&logoColor=354C39)
+### Backend & Database
 
-**Collaboration**
+![Java](https://img.shields.io/badge/Java-F7F5ED?style=flat-square&logo=openjdk&logoColor=354C39)
+![Oracle](https://img.shields.io/badge/Oracle-F7F5ED?style=flat-square&logo=oracle&logoColor=F80000)
+![MyBatis](https://img.shields.io/badge/MyBatis-E8EDE3?style=flat-square)
 
-![Git](https://img.shields.io/badge/Git-F7F5ED?style=flat-square&logo=git&logoColor=354C39) ![GitHub](https://img.shields.io/badge/GitHub-F7F5ED?style=flat-square&logo=github&logoColor=354C39) ![Notion](https://img.shields.io/badge/Notion-F7F5ED?style=flat-square&logo=notion&logoColor=354C39)
+### Currently Learning
 
-## How I work
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-E8EDE3?style=flat-square&logo=springboot&logoColor=6B856C)
+![MySQL](https://img.shields.io/badge/MySQL-E8EDE3?style=flat-square&logo=mysql&logoColor=354C39)
 
-- **Think in products** — 서비스가 필요한 이유와 사용자 경험을 고민합니다.
-- **Solve with constraints** — 기획 의도를 살릴 수 있는 현실적인 구현 방법을 찾습니다.
-- **Build together** — 맡은 일에 책임을 지고, 어려움과 피드백을 팀원들과 공유합니다.
+### Tools
 
----
+![Git](https://img.shields.io/badge/Git-F7F5ED?style=flat-square&logo=git&logoColor=354C39)
+![GitHub](https://img.shields.io/badge/GitHub-F7F5ED?style=flat-square&logo=github&logoColor=354C39)
+![Notion](https://img.shields.io/badge/Notion-F7F5ED?style=flat-square&logo=notion&logoColor=354C39)
+![VS Code](https://img.shields.io/badge/VS%20Code-F7F5ED?style=flat-square)
 
-<div align="center">
+## Experience
 
-[View my portfolio ↗](https://app.notion.com/p/5d6299e587b98253b65001320a6d135b)
+- 2026.09 ~ 현재 — UMC 11기 WEB
+- 2026.09 ~ 2026.12 — CampusMatching 팀장 및 웹 개발
+- 2024.07 ~ 2024.09 — NPC Rocket Rider Unity 개발
 
-</div>
+## Contact
+
+- Email: catch919@gmail.com
+- [Portfolio](https://app.notion.com/p/5d6299e587b98253b65001320a6d135b)
